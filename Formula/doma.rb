@@ -6,7 +6,7 @@
 class Doma < Formula
   desc "Directory tag manager - put your directories on the cutting board"
   homepage "https://github.com/hahwul/doma"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   # doma ships prebuilt binaries: Linux is statically linked (musl) and macOS
@@ -15,28 +15,28 @@ class Doma < Formula
   # guard in release-binary.yml enforces that no Homebrew dylib leaks in.
   on_macos do
     on_arm do
-      url "https://github.com/hahwul/doma/releases/download/v0.6.0/doma-v0.6.0-osx-arm64"
-      sha256 "ddc8a4f632b997ff234b5d72dabb9a57015c8d95a893249b4f12db06490cc134"
+      url "https://github.com/hahwul/doma/releases/download/v0.6.1/doma-v0.6.1-osx-arm64"
+      sha256 "db1eb36b9870ada8658010ce2eff6ff4eda4b39b4ab14f68281121333a708942"
     end
     on_intel do
-      url "https://github.com/hahwul/doma/releases/download/v0.6.0/doma-v0.6.0-osx-x86_64"
-      sha256 "a684ccdcda331cb9f242a7afe79d765edd3ed496f6eb852d8af4837c61af36ef"
+      url "https://github.com/hahwul/doma/releases/download/v0.6.1/doma-v0.6.1-osx-x86_64"
+      sha256 "6a7a2d1299e244fc4c76037572250f3cfdf9201b9bd0cc6aadd0496f9a9cbf6b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hahwul/doma/releases/download/v0.6.0/doma-v0.6.0-linux-arm64"
-      sha256 "e037e7ec2627a81e4875c081fef6438b9a41434ddb6914a164b99b3885b67b7b"
+      url "https://github.com/hahwul/doma/releases/download/v0.6.1/doma-v0.6.1-linux-arm64"
+      sha256 "ebb47a4376ca408a1c768be5e9f63b61447e5a754adb5c87e48bc7e194046956"
     end
     on_intel do
-      url "https://github.com/hahwul/doma/releases/download/v0.6.0/doma-v0.6.0-linux-x86_64"
-      sha256 "24b10ebba0e1070ae355feebd412ba40f2b288ad6b446c745221f02a71f76646"
+      url "https://github.com/hahwul/doma/releases/download/v0.6.1/doma-v0.6.1-linux-x86_64"
+      sha256 "ac905133297f0b02b79b5a95c0084103239027893b1fbdb9efa3ae7aa45600df"
     end
   end
 
   def install
-    bin.install Dir["doma-v0.6.0-*"].first => "doma"
+    bin.install Dir["doma-v0.6.1-*"].first => "doma"
   end
 
   test do
